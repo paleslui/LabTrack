@@ -14,6 +14,15 @@ It replaces spreadsheets and handwritten logs with a structured, role-aware, dat
 
 ---
 
+## Demo
+
+**[novus-opus.ch/labtrack](https://novus-opus.ch/labtrack/)** runs this backend, unchanged, inside your browser:
+Python, Flask, SQLAlchemy and SQLite are compiled to WebAssembly ([Pyodide](https://pyodide.org)), and the
+page's requests are handed to Flask in the same tab. There is no server; a reload starts over with the
+demo data. `demo/build_demo.py` builds it.
+
+---
+
 ## Quick Start
 
 ```bash
