@@ -19,8 +19,8 @@ No database server, no Docker, no Node.js required for running the app.
 
 ```bash
 # Clone
-git clone https://github.com/paleslui/LabTrack_SoE_Palese_Luigi_Dayal_Shweta.git
-cd LabTrack_SoE_Palese_Luigi_Dayal_Shweta
+git clone https://github.com/paleslui/LabTrack.git
+cd LabTrack
 
 # Install dependencies
 pip3 install -r requirements.txt

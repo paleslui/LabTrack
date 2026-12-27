@@ -1,7 +1,6 @@
 # LabTrack: Laboratory Sample Management System
 
 > **Course:** Software Engineering and Design Patterns, ACLS  
-> **Team:** Palese Luigi, Dayal Shweta  
 > **Stack:** Python 3.11+, Flask, SQLite/SQLAlchemy, pytest  
 
 
@@ -19,8 +18,8 @@ It replaces spreadsheets and handwritten logs with a structured, role-aware, dat
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/paleslui/LabTrack_SoE_Palese_Luigi_Dayal_Shweta.git
-cd LabTrack_SoE_Palese_Luigi_Dayal_Shweta
+git clone https://github.com/paleslui/LabTrack.git
+cd LabTrack
 pip3 install -r requirements.txt
 
 # 2. Configure environment
